@@ -1,0 +1,4 @@
+﻿services:
+  alertmanager:
+    ports: !reset
+      - "19093:9093"

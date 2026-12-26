@@ -1,0 +1,114 @@
+[
+  {
+    "id": "LN-E7557E71",
+    "shopName": "Shree Ganesh Kirana",
+    "ownerName": "Ramesh Patel",
+    "amount": 45000,
+    "outstandingBalance": 30000,
+    "interestRate": 13.5,
+    "tenureMonths": 6,
+    "purpose": "festival_inventory",
+    "status": "disbursed",
+    "repayments": [
+      {
+        "repaymentId": "REP-FE1CAC1C",
+        "amount": 15000,
+        "reference": "UPI-99281721",
+        "paidAt": "2026-12-22T17:13:52.065Z",
+        "recordedBy": "collections-vikram"
+      }
+    ],
+    "createdAt": "2026-12-22T17:13:51.945Z",
+    "updatedAt": "2026-12-22T17:13:52.065Z",
+    "createdBy": "ops-priya",
+    "updatedBy": "collections-vikram"
+  },
+  {
+    "id": "LN-5B7B1715",
+    "shopName": "Meera Tailoring Studio",
+    "ownerName": "Meera Nair",
+    "amount": 25000,
+    "outstandingBalance": 0,
+    "interestRate": 15,
+    "tenureMonths": 4,
+    "purpose": "sewing_machine",
+    "status": "repaid",
+    "repayments": [
+      {
+        "repaymentId": "REP-8F664136",
+        "amount": 25000,
+        "reference": "UPI-99281888",
+        "paidAt": "2026-12-22T17:13:52.117Z",
+        "recordedBy": "collections-vikram"
+      }
+    ],
+    "createdAt": "2026-12-22T17:13:52.074Z",
+    "updatedAt": "2026-12-22T17:13:52.117Z",
+    "createdBy": "ops-priya",
+    "updatedBy": "collections-vikram"
+  },
+  {
+    "id": "LN-B6BBF5EA",
+    "shopName": "Asha Medical Store",
+    "ownerName": "Deepak Verma",
+    "amount": 80000,
+    "outstandingBalance": 80000,
+    "interestRate": 13.8,
+    "tenureMonths": 9,
+    "purpose": "cold_storage_fridge",
+    "status": "approved",
+    "repayments": [],
+    "createdAt": "2026-12-22T17:13:52.129Z",
+    "updatedAt": "2026-12-22T17:13:52.154Z",
+    "createdBy": "ops-priya",
+    "updatedBy": "underwriter-raj"
+  },
+  {
+    "id": "LN-6A041A95",
+    "shopName": "Fresh Bite Bakery",
+    "ownerName": "Imran Khan",
+    "amount": 35000,
+    "outstandingBalance": 35000,
+    "interestRate": 15.5,
+    "tenureMonths": 6,
+    "purpose": "deck_oven",
+    "status": "under_review",
+    "repayments": [],
+    "createdAt": "2026-12-22T17:13:52.162Z",
+    "updatedAt": "2026-12-22T17:13:52.176Z",
+    "createdBy": "ops-priya",
+    "updatedBy": "ops-kavita"
+  },
+  {
+    "id": "LN-588162AA",
+    "shopName": "Kaveri Mobile Repair",
+    "ownerName": "Arjun Shetty",
+    "amount": 18000,
+    "outstandingBalance": 18000,
+    "interestRate": 16,
+    "tenureMonths": 3,
+    "purpose": "spare_parts",
+    "status": "rejected",
+    "repayments": [],
+    "createdAt": "2026-12-22T17:13:52.187Z",
+    "updatedAt": "2026-12-22T17:13:52.194Z",
+    "createdBy": "ops-priya",
+    "updatedBy": "underwriter-raj"
+  },
+  {
+    "id": "LN-D975054E",
+    "shopName": "Bharat Stationery Mart",
+    "ownerName": "Kiran Joshi",
+    "amount": 30000,
+    "outstandingBalance": 30000,
+    "interestRate": 14.5,
+    "tenureMonths": 6,
+    "purpose": "back_to_school_stock",
+    "status": "under_review",
+    "repayments": [],
+    "createdAt": "2026-12-22T17:14:24.114Z",
+    "updatedAt": "2026-12-22T17:14:24.153Z",
+    "createdBy": "ops-priya",
+    "updatedBy": "underwriter-raj"
+  }
+]

@@ -1,0 +1,38 @@
+groups:
+  - name: shoplend_slo_alerts
+    interval: 15s
+    rules:
+      - alert: LendingHighErrorRate
+        expr: >
+          (
+            sum(rate(http_requests_total{status_class="5xx"}[1m]))
+            /
+            clamp_min(sum(rate(http_requests_total[1m])), 0.001)
+          ) > 0.05
+        for: 1m
+        labels:
+          severity: critical
+          team: fintech-platform
+          service: shoplend-api
+        annotations:
+          summary: "Micro-lending API 5xx error rate exceeded 5%"
+          description: "5xx error rate is {{ $value | humanizePercentage }} over the last 1m (SLO threshold: 5%)."
+          runbook_url: "https://github.com/<your-org>/fintech-observability-stack/blob/main/docs/RUNBOOK.md#lendinghigherrorrate"
+          dashboard_url: "http://localhost:3001/d/shoplend-observability"
+
+      - alert: LendingHighLatencyP95
+        expr: >
+          histogram_quantile(
+            0.95,
+            sum(rate(http_request_duration_seconds_bucket[1m])) by (le)
+          ) > 0.5
+        for: 1m
+        labels:
+          severity: warning
+          team: fintech-platform
+          service: shoplend-api
+        annotations:
+          summary: "Micro-lending API p95 latency exceeded 500ms SLO"
+          description: "p95 latency is {{ $value | humanizeDuration }} over the last 1m (SLO threshold: 500ms)."
+          runbook_url: "https://github.com/<your-org>/fintech-observability-stack/blob/main/docs/RUNBOOK.md#lendinghighlatencyp95"
+          dashboard_url: "http://localhost:3001/d/shoplend-observability"
